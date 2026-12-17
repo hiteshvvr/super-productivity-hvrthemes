@@ -5,13 +5,18 @@
 Designed for maximum readability and visual flow, every theme bundles both **High-Contrast Daylight (Light Mode)** and **Neon Ayu Mirage (Dark Mode)** into a single offline-ready `.css` file.
 
 ---
-
 ## 📸 Screenshots
+
+| Daylight Mode (Light) | Neon Ayu Mirage (Dark) |
+| :---: | :---: |
+| ![light](https://github.com/user-attachments/assets/b70a0d9d-75a3-4c4e-8f9b-91417fc6c2df) | ![dark](https://github.com/user-attachments/assets/5b8a6a38-9f71-4bcb-976d-2c7f76541779) |
+
+<!-- ## 📸 Screenshots
 
 > *Tip: Replace these placeholders with screenshots of your Light and Dark modes!*
 
 |<img width="1512" height="982" alt="light" src="https://github.com/user-attachments/assets/b70a0d9d-75a3-4c4e-8f9b-91417fc6c2df" />|
-||<img width="1512" height="982" alt="dark" src="https://github.com/user-attachments/assets/5b8a6a38-9f71-4bcb-976d-2c7f76541779" />
+||<img width="1512" height="982" alt="dark" src="https://github.com/user-attachments/assets/5b8a6a38-9f71-4bcb-976d-2c7f76541779" /> -->
 
 
 ---
