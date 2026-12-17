@@ -1,0 +1,458 @@
+/* =========================================================
+   hvrcolor theme, based on ayu or similar 
+   ========================================================= */
+/* 1. Crisp, Naturally Thick Anka/Coder + Iosevka Typography */
+*:not(mat-icon):not(.mat-icon):not(.material-icons):not(.material-symbols-outlined):not(.material-symbols-rounded) {
+  /*Choose fonts, I love Iosevka, you can try with anything, Anka/Coder looks cool too*/
+  font-family: "Iosevka Slab", "Anka Coder", "Iosevka", "Iosevka Term", monospace !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+}
+
+h1, h2, h3, h4, .section-title, .task-title {
+  font-weight: 700 !important;
+}
+
+/* Keep Material Icons razor-sharp */
+mat-icon,
+.mat-icon,
+.material-icons {
+  font-family: 'Material Symbols Outlined', 'Material Icons', sans-serif !important;
+  font-weight: normal !important;
+  letter-spacing: normal !important;
+}
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined', sans-serif !important;
+  font-weight: normal !important;
+  letter-spacing: normal !important;
+}
+.material-symbols-rounded {
+  font-family: 'Material Symbols Rounded', sans-serif !important;
+  font-weight: normal !important;
+  letter-spacing: normal !important;
+}
+
+/* 2. High-Contrast Terminal Light Palette (Matches your terminal screenshot!) */
+:root,
+body,
+body.isLightTheme {
+  /* Airy Bright Surfaces */
+  --bg: #f6f8fa !important;
+  --bg-lighter: #ffffff !important;
+  --bg-darker: #eef2f6 !important;
+  --bg-super-light: #ffffff !important;
+  --card-bg: #ffffff !important;
+  --card-bg-hover: #f0f7ff !important;
+  --selected-task-bg-color: #e8f2ff !important;
+
+  /* Saturated Terminal Ink Colors */
+  --text-color: #1f3a60 !important;              /* Deep Cobalt Navy for main text */
+  --text-color-muted: #7b4b94 !important;        /* Rich Plum/Purple for secondary labels */
+  --text-color-most-intense: #0d47a1 !important; /* Electric Terminal Blue */
+  --extra-border-color: #d8e1eb !important;
+  --divider-color: #d8e1eb !important;
+
+  /* 5 Vivid Terminal Accents */
+  --term-blue: #1565c0 !important;               /* Folders / Sidebar / Primary */
+  --term-purple: #8e24aa !important;             /* Prompt Path / Tags */
+  --term-orange: #ef6c00 !important;             /* Python / Active Tabs / Toggles */
+  --term-red: #d32f2f !important;                /* Git Status / Warnings / Due */
+  --term-green: #2e7d32 !important;              /* Git Additions / Timers / Done */
+
+  --c-primary: #1565c0 !important;
+  --c-accent: #ef6c00 !important;
+  --c-warn: #d32f2f !important;
+  --c-success: #2e7d32 !important;
+  --focus-ring: #1565c0 !important;
+  --focus-ring-color: #1565c0 !important;
+  --palette-primary-500: #1565c0 !important;
+  --palette-accent-500: #ef6c00 !important;
+  --palette-warn-500: #d32f2f !important;
+
+  /* Validator Tokens */
+  --surface-0: #f6f8fa !important;
+  --surface-1: #ffffff !important;
+  --surface-2: #eef2f6 !important;
+  --surface-3: #e3eaf2 !important;
+  --surface-4: #d8e1eb !important;
+  --ink: #1f3a60 !important;
+  --ink-muted: #7b4b94 !important;
+  --ink-subtle: #5c7699 !important;
+  --ink-strong: #0d47a1 !important;
+  --ink-on-channel: 21 101 192 !important;
+  --brand: #1565c0 !important;
+  --border: #d8e1eb !important;
+  --border-subtle: #e6ecf2 !important;
+  --border-strong: #b8c7d9 !important;
+  --separator: #d8e1eb !important;
+  --divider: #d8e1eb !important;
+  --scrim: rgba(13, 30, 58, 0.35) !important;
+
+  /* Angular Material Switches, Tabs & Outlines */
+  --mdc-switch-selected-track-color: #ef6c00 !important;
+  --mdc-switch-selected-hover-track-color: #e65100 !important;
+  --mdc-switch-selected-focus-track-color: #ef6c00 !important;
+  --mdc-switch-selected-pressed-track-color: #d84315 !important;
+  --mdc-switch-selected-handle-color: #ffffff !important;
+  --mdc-switch-selected-icon-color: #ef6c00 !important;
+  --mat-tab-header-active-focus-indicator-color: #1565c0 !important;
+  --mat-tab-header-active-label-text-color: #1565c0 !important;
+  --mdc-outlined-text-field-focus-outline-color: #1565c0 !important;
+  --mdc-outlined-text-field-focus-label-text-color: #1565c0 !important;
+  --mat-sys-primary: #1565c0 !important;
+}
+
+/* 3. Neon Ayu Mirage Dark Mode (Dark Mode Toggle) */
+body.isDarkTheme {
+  --bg: #1a1f2b !important;
+  --bg-lighter: #212736 !important;
+  --bg-darker: #141822 !important;
+  --bg-super-light: #283042 !important;
+  --card-bg: #212736 !important;
+  --card-bg-hover: #283145 !important;
+  --selected-task-bg-color: #2d3852 !important;
+
+  --text-color: #82aaff !important;              /* Electric Periwinkle Blue */
+  --text-color-muted: #c792ea !important;        /* Vivid Orchid Purple */
+  --text-color-most-intense: #ffffff !important;
+  --extra-border-color: #2e374a !important;
+  --divider-color: #2e374a !important;
+
+  --term-blue: #73d0ff !important;
+  --term-purple: #d4bfff !important;
+  --term-orange: #ffae57 !important;
+  --term-red: #ff6b6b !important;
+  --term-green: #bae67e !important;
+
+  --c-primary: #73d0ff !important;
+  --c-accent: #ffae57 !important;
+  --c-warn: #ff6b6b !important;
+  --c-success: #bae67e !important;
+  --focus-ring: #73d0ff !important;
+  --focus-ring-color: #73d0ff !important;
+  --palette-primary-500: #73d0ff !important;
+  --palette-accent-500: #ffae57 !important;
+  --palette-warn-500: #ff6b6b !important;
+
+  --surface-0: #1a1f2b !important;
+  --surface-1: #212736 !important;
+  --surface-2: #283042 !important;
+  --surface-3: #303a50 !important;
+  --surface-4: #39455e !important;
+  --ink: #82aaff !important;
+  --ink-muted: #c792ea !important;
+  --ink-subtle: #707a8c !important;
+  --ink-strong: #ffffff !important;
+  --ink-on-channel: 115 208 255 !important;
+  --brand: #73d0ff !important;
+  --border: #2e374a !important;
+  --border-subtle: #252c3d !important;
+  --border-strong: #43506b !important;
+  --separator: #2e374a !important;
+  --divider: #2e374a !important;
+  --scrim: rgba(10, 13, 20, 0.65) !important;
+
+  --mdc-switch-selected-track-color: #ffae57 !important;
+  --mdc-switch-selected-hover-track-color: #ffc27d !important;
+  --mdc-switch-selected-focus-track-color: #ffae57 !important;
+  --mdc-switch-selected-pressed-track-color: #f29635 !important;
+  --mdc-switch-selected-handle-color: #1a1f2b !important;
+  --mdc-switch-selected-icon-color: #1a1f2b !important;
+  --mat-tab-header-active-focus-indicator-color: #73d0ff !important;
+  --mat-tab-header-active-label-text-color: #73d0ff !important;
+  --mdc-outlined-text-field-focus-outline-color: #73d0ff !important;
+  --mdc-outlined-text-field-focus-label-text-color: #73d0ff !important;
+  --mat-sys-primary: #73d0ff !important;
+}
+
+/* 4. Surfaces & Sidebar */
+html,
+body,
+mat-sidenav-container,
+.mat-sidenav-content {
+  background-color: var(--bg) !important;
+  color: var(--text-color) !important;
+}
+
+mat-sidenav,
+.mat-drawer {
+  background-color: var(--bg-darker) !important;
+  border-right: 2px solid var(--extra-border-color) !important;
+}
+
+/* 5. Full Terminal Syntax Color Mapping */
+
+/* Sidebar items in Cobalt Blue & icons in Warm Orange */
+mat-sidenav .mat-mdc-list-item,
+.mat-drawer a,
+.mat-drawer button {
+  color: var(--term-blue) !important;
+}
+
+mat-sidenav mat-icon,
+.mat-drawer mat-icon {
+  color: var(--term-orange) !important;
+}
+
+/* Active Sidebar Route dynamically matches its row's own color! */
+.isActiveRoute,
+magic-side-nav nav-item .nav-link.active,
+magic-side-nav nav-item:has(.active) {
+  background-color: color-mix(in srgb, var(--nav-row-ink, var(--term-purple)) 28%, transparent) !important;
+  border-left: 4px solid var(--nav-row-ink, var(--term-red)) !important;
+  border-radius: 0 8px 8px 0 !important;
+}
+
+
+/* Section Headings in Vivid Purple */
+h1, h2, h3, .section-title {
+  color: var(--term-purple) !important;
+}
+
+/* Task Cards with Colorful Left Status Bars */
+task,
+.task-inner,
+mat-card,
+.mat-mdc-card,
+.mat-expansion-panel {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--extra-border-color) !important;
+  border-left: 4px solid var(--term-blue) !important;
+  border-radius: 8px !important;
+}
+
+task:hover > .task-inner {
+  background-color: var(--card-bg-hover) !important;
+  border-left: 4px solid var(--term-orange) !important;
+}
+
+.isSelected > .task-inner,
+task.isSelected {
+  background-color: var(--selected-task-bg-color) !important;
+  border-color: var(--term-purple) !important;
+  border-left: 4px solid var(--term-purple) !important;
+}
+
+/* Task Titles in Crisp Blue, Sub-notes in Purple */
+.task-title,
+.title {
+  color: var(--term-blue) !important;
+}
+
+.mat-mdc-card-subtitle,
+small,
+.hint,
+.description {
+  color: var(--term-purple) !important;
+}
+
+/* Tags & Badges in Vivid Orange & Purple */
+tag,
+.tag,
+.mat-mdc-chip {
+  background-color: color-mix(in srgb, var(--term-orange) 15%, transparent) !important;
+  color: var(--term-orange) !important;
+  border: 1px solid color-mix(in srgb, var(--term-orange) 45%, transparent) !important;
+}
+
+/* Timers, Play Buttons & Done Marks in Terminal Green */
+.time-estimate,
+.time-spent,
+.task-time,
+.play-btn,
+.isDone .check-done,
+.check-done:hover {
+  color: var(--term-green) !important;
+}
+
+/* Overdue, Delete & Alerts in Terminal Red */
+.isOverdue,
+.warn,
+button[color="warn"] {
+  color: var(--term-red) !important;
+}
+
+/* =========================================================
+   Rainbow V6: Full Top-Nav + Section Headers + Protected
+   Project Icons
+   ========================================================= */
+body {
+  --nav-red: #e6194b;      /* Vivid Crimson Red */
+  --nav-orange: #f58231;   /* Rich Tangerine */
+  --nav-amber: #d99b00;    /* Deep Gold */
+  --nav-green: #22a847;    /* Crisp Emerald Green */
+  --nav-cyan: #0099cc;     /* Electric Cerulean */
+  --nav-purple: #911eb4;   /* Vivid Violet */
+  --nav-pink: #e6198e;     /* Hot Magenta */
+  --nav-default-ink: #34445f;
+}
+
+body.isDarkTheme {
+  --nav-red: #ff3b6b;      /* Electric Coral Red */
+  --nav-orange: #ff8c24;   /* Vivid Tangerine */
+  --nav-amber: #ffd426;    /* Bright Laser Yellow */
+  --nav-green: #39ff7a;    /* Neon Mint Green */
+  --nav-cyan: #00e5ff;     /* Electric Cyan */
+  --nav-purple: #c864ff;   /* Vivid Neon Violet */
+  --nav-pink: #ff4dd2;     /* Hot Magenta */
+  --nav-default-ink: #d7dded;
+}
+
+/* Base label styling */
+magic-side-nav nav-item .nav-label,
+magic-side-nav nav-list-tree .nav-label {
+  color: var(--nav-row-ink, var(--nav-default-ink)) !important;
+  font-weight: 700 !important;
+}
+
+/* ---------------------------------------------------------
+   1. Top 6 Items: Anchored directly off Planner (3rd item)
+   so Today (1st), Inbox (2nd), and Brain Dump (6th) always match!
+   --------------------------------------------------------- */
+/* 1. Today (2 items before Planner) -> Coral Red */
+magic-side-nav nav-item:has(+ nav-item + nav-item a[href*="planner" i]),
+magic-side-nav :is(li, .nav-item-wrapper):has(+ * + * a[href*="planner" i]) {
+  --nav-row-ink: var(--nav-red);
+}
+
+/* 2. Inbox (1 item before Planner) -> Neon Purple */
+magic-side-nav nav-item:has(+ nav-item a[href*="planner" i]),
+magic-side-nav :is(li, .nav-item-wrapper):has(+ * a[href*="planner" i]) {
+  --nav-row-ink: var(--nav-purple);
+}
+
+/* 3. Planner -> Electric Cyan */
+magic-side-nav nav-item:has(a[href*="planner" i]),
+magic-side-nav :is(li, .nav-item-wrapper):has(a[href*="planner" i]) {
+  --nav-row-ink: var(--nav-cyan);
+}
+
+/* 4. Schedule -> Vivid Orange */
+magic-side-nav nav-item:has(a[href*="schedule" i]),
+magic-side-nav :is(li, .nav-item-wrapper):has(a[href*="schedule" i]) {
+  --nav-row-ink: var(--nav-orange);
+}
+
+/* 5. Habits -> Neon Green */
+magic-side-nav nav-item:has(a[href*="habit" i]),
+magic-side-nav :is(li, .nav-item-wrapper):has(a[href*="habit" i]) {
+  --nav-row-ink: var(--nav-green);
+}
+
+/* 6. Brain Dump (immediately after Habits) -> Laser Yellow/Gold */
+magic-side-nav nav-item:has(a[href*="habit" i]) + nav-item,
+magic-side-nav :is(li, .nav-item-wrapper):has(a[href*="habit" i]) + * {
+  --nav-row-ink: var(--nav-amber);
+}
+
+/* Color BOTH text and icons for the top 6 items (including counter badges) */
+magic-side-nav nav-item:not(nav-list-tree nav-item) :is(.nav-label, .nav-icon, mat-icon, svg, .badge, .count),
+magic-side-nav :is(li, .nav-item-wrapper):not(nav-list-tree *) :is(.nav-label, .nav-icon, mat-icon, svg) {
+  color: var(--nav-row-ink) !important;
+}
+
+/* ---------------------------------------------------------
+   2. Collapsible Section Headers (Views, Projects, Tags)
+   --------------------------------------------------------- */
+/* 1st tree section: Views -> Electric Cyan */
+magic-side-nav nav-list-tree:nth-of-type(1) > :is(button, .tree-header, .nav-group-header, div:first-child) {
+  --section-ink: var(--nav-cyan);
+}
+
+/* 2nd tree section: Projects -> Neon Purple */
+magic-side-nav nav-list-tree:nth-of-type(2) > :is(button, .tree-header, .nav-group-header, div:first-child) {
+  --section-ink: var(--nav-purple);
+}
+
+/* 3rd tree section: Tags -> Vivid Orange */
+magic-side-nav nav-list-tree:nth-of-type(3) > :is(button, .tree-header, .nav-group-header, div:first-child) {
+  --section-ink: var(--nav-orange);
+}
+
+/* Apply section header colors to their text, chevron, and +/eye icons */
+magic-side-nav nav-list-tree > :is(button, .tree-header, .nav-group-header, div:first-child) :is(span, .nav-label, mat-icon, svg) {
+  color: var(--section-ink) !important;
+  font-weight: 800 !important;
+}
+
+/* ---------------------------------------------------------
+   3. Project & Tag Rows: Cycle vibrant colors on text ONLY
+   (Leaves custom per-project icon colors completely untouched)
+   --------------------------------------------------------- */
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):nth-child(6n + 1) { --nav-row-ink: var(--nav-red); }
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):nth-child(6n + 2) { --nav-row-ink: var(--nav-purple); }
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):nth-child(6n + 3) { --nav-row-ink: var(--nav-cyan); }
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):nth-child(6n + 4) { --nav-row-ink: var(--nav-green); }
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):nth-child(6n + 5) { --nav-row-ink: var(--nav-amber); }
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):nth-child(6n)     { --nav-row-ink: var(--nav-pink); }
+
+/* Keep bottom utility items (Search, Help, Settings) clean neutral */
+magic-side-nav .bottom-nav nav-item,
+magic-side-nav > nav-list:last-of-type nav-item {
+  --nav-row-ink: var(--nav-default-ink);
+}
+
+/* Active route emphasis */
+magic-side-nav nav-item .nav-link.active .nav-label {
+  font-weight: 800 !important;
+}
+
+/* Match active project/route background & border to the row's own text color */
+magic-side-nav nav-list-tree :is(.isActiveRoute, .active, [aria-current="page"]) {
+  background-color: color-mix(in srgb, var(--nav-row-ink, var(--nav-default-ink)) 18%, transparent) !important;
+  border-left: 4px solid var(--nav-row-ink, var(--nav-default-ink)) !important;
+}
+
+/* =========================================================
+   Match Active Item Background & Border to Row's Own Color
+   ========================================================= */
+
+/* 1. Clear Angular Material's built-in pinkish/purple active state overlay */
+magic-side-nav :is(.isActiveRoute, .active, .mdc-list-item--activated, [aria-current="page"])::before,
+magic-side-nav :is(.isActiveRoute, .active, .mdc-list-item--activated, [aria-current="page"]) .mat-mdc-focus-indicator {
+  background-color: transparent !important;
+  opacity: 0 !important;
+}
+
+/* 2. Apply the row's exact --nav-row-ink color as the background pill & border */
+magic-side-nav nav-item:has(.isActiveRoute, .active, [aria-current="page"]) :is(.nav-link, a, button, .isActiveRoute, .active),
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li):has(.isActiveRoute, .active, [aria-current="page"]) :is(.nav-link, a, button, .isActiveRoute, .active) {
+  background-color: color-mix(in srgb, var(--nav-row-ink) 18%, transparent) !important;
+  border-left: 4px solid var(--nav-row-ink) !important;
+  border-radius: 0 8px 8px 0 !important;
+}
+
+/* 3. Keep the active label & count badge crisp in that same row color */
+magic-side-nav :is(.isActiveRoute, .active, [aria-current="page"]) :is(.nav-label, .badge, .count) {
+  color: var(--nav-row-ink) !important;
+  font-weight: 800 !important;
+}
+
+/* =========================================================
+   Match Active Project/Route Pill & Bar to Row's Own Color
+   ========================================================= */
+
+/* 1. Override local primary color variables on every row so Super Productivity's
+      built-in active pill and left indicator bar automatically use --nav-row-ink! */
+magic-side-nav nav-item,
+magic-side-nav nav-list-tree :is(tree-dnd-node, tree-dnd-item, .tree-dnd-node, .tree-dnd-item, .tree-node, .cdk-drag, li) {
+  --c-primary: var(--nav-row-ink, var(--nav-default-ink)) !important;
+  --palette-primary-500: var(--nav-row-ink, var(--nav-default-ink)) !important;
+  --mat-sys-primary: var(--nav-row-ink, var(--nav-default-ink)) !important;
+}
+
+/* 2. Explicitly style active nav-item (whether .active is on nav-item or inside it) */
+magic-side-nav nav-item:is(.active, .isActive, .isActiveRoute, [aria-current="page"]),
+magic-side-nav nav-item:has(.active, .isActive, .isActiveRoute, [aria-current="page"]),
+magic-side-nav nav-item:is(.active, .isActive, .isActiveRoute, [aria-current="page"]) > :is(a, button, .nav-link, div),
+magic-side-nav nav-item > :is(a, button, .nav-link, div):is(.active, .isActive, .isActiveRoute, [aria-current="page"]) {
+  background-color: color-mix(in srgb, var(--nav-row-ink) 18%, transparent) !important;
+  border-left: 4px solid var(--nav-row-ink) !important;
+}
+
+/* 3. Remove any inner duplicate border or blue tint on the active pill */
+magic-side-nav nav-item:is(.active, .isActive, .isActiveRoute, [aria-current="page"]) > :is(a, button, .nav-link)::before,
+magic-side-nav nav-item > :is(a, button, .nav-link):is(.active, .isActive, .isActiveRoute, [aria-current="page"])::before {
+  background-color: var(--nav-row-ink) !important;
+}
+
