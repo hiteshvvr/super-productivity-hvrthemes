@@ -10,11 +10,9 @@ Designed for maximum readability and visual flow, every theme bundles both **Hig
 
 > *Tip: Replace these placeholders with screenshots of your Light and Dark modes!*
 
-| Daylight Mode (Light) | Neon Ayu Mirage (Dark) |
-| <img width="1512" height="982" alt="light" src="https://github.com/user-attachments/assets/2a2f8efa-9a01-49bb-8056-394eb5a0a5b9" />
-| <img width="1512" height="982" alt="dark" src="https://github.com/user-attachments/assets/4ef0d970-b6e9-4f7d-bfc5-67c9a01918ce" />
-|
-| ![hvrcolor Light Mode](screenshots/light-mode.png) | ![hvrcolor Dark Mode](screenshots/dark-mode.png) |
+|<img width="1512" height="982" alt="light" src="https://github.com/user-attachments/assets/b70a0d9d-75a3-4c4e-8f9b-91417fc6c2df" />|
+||<img width="1512" height="982" alt="dark" src="https://github.com/user-attachments/assets/5b8a6a38-9f71-4bcb-976d-2c7f76541779" />
+
 
 ---
 
