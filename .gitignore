@@ -1,0 +1,34 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node / Build tools (if compiling CSS from templates/Sass/PostCSS)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build & Release outputs
+# (Uncomment dist/ or build/ if you generate your final .css via build scripts and attach them to GitHub Releases instead of tracking them in Git)
+# dist/
+# build/
+*.zip
+plugin.zip
+
+# Editor & IDE directories
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & local test files
+.env
+.env.local
